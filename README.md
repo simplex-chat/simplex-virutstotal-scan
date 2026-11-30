@@ -1,5 +1,5 @@
 # VirusTotal Scan Results
-_Last updated: 2026-11-29 02:08:24 UTC_
+_Last updated: 2026-11-30 02:06:53 UTC_
 
 ## [v7.1.5](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.5)
 | File | Threats detected | Safe? |
@@ -24,7 +24,7 @@ _Last updated: 2026-11-29 02:08:24 UTC_
 | simplex-desktop-ubuntu-22_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/cdbd9fbddd98d4fdbfd35ed583db053f5da65247395a8ab3b2d5c2d556c8d342) | ✅ |
 | simplex-desktop-ubuntu-24_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/4abb861eb06bf4dbb3f23c236b85fe90a372dd9975be5530e109532f4d54d70e) | ✅ |
 | simplex-desktop-ubuntu-24_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/403905ba82d092a807e8f8ed87efbb75740d084be2c77ef80116f8cab4ea7a51) | ✅ |
-| simplex-desktop-windows-x86_64.msi | [0/74](https://www.virustotal.com/gui/file/8a05b66924a6eaa425a0ea3920a4e4d0d7028bb2ed29e2cb009dfd2a6308849a) | ✅ |
+| simplex-desktop-windows-x86_64.msi | [0/72](https://www.virustotal.com/gui/file/8a05b66924a6eaa425a0ea3920a4e4d0d7028bb2ed29e2cb009dfd2a6308849a) | ✅ |
 | simplex-desktop-x86_64.AppImage | [0/74](https://www.virustotal.com/gui/file/bc3216775821b0d2f8b4d02a04448743c6477ab5a4581cae63e1f6fc7a4eee6d) | ✅ |
 | simplex.apk | [0/74](https://www.virustotal.com/gui/file/abdb9d484f09f3e18eb430de3c7d2bcb75ef7e32db2e4b5bf1a7a66978fc60b8) | ✅ |
 
