@@ -1,5 +1,5 @@
 # VirusTotal Scan Results
-_Last updated: 2026-12-02 02:55:16 UTC_
+_Last updated: 2026-12-03 02:10:26 UTC_
 
 ## [v7.1.5](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.5)
 | File | Threats detected | Safe? |
