@@ -1,5 +1,5 @@
 # VirusTotal Scan Results
-_Last updated: 2026-12-10 02:05:39 UTC_
+_Last updated: 2026-12-11 02:05:46 UTC_
 
 ## [v7.1.5](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.5)
 | File | Threats detected | Safe? |
@@ -8,7 +8,7 @@ _Last updated: 2026-12-10 02:05:39 UTC_
 | simplex-armv7a.apk | [0/74](https://www.virustotal.com/gui/file/8ba8c3daa79a8cf36eb90cd0bbcc281f6ca0dc50183eb5eb36d6fa99d8a7d2d4) | ✅ |
 | simplex-chat-macos-aarch64 | [0/71](https://www.virustotal.com/gui/file/6fcb69b2769f34ae7dc70ded468a307c7969a1f556fafcc0736df003f47067f0) | ✅ |
 | simplex-chat-macos-x86-64 | [1/74](https://www.virustotal.com/gui/file/8b8179cc99cc8aed3cf3fe98fbb1775c6f5fdb95d3d1b1ff1d60862faaeb9e84) | 🛑 |
-| simplex-chat-ubuntu-22_04-aarch64 | [0/72](https://www.virustotal.com/gui/file/6e1fc12fbfd819e05de872fe29472f6be6553c4ee7ee223e4a1ed8bedf5038a0) | ✅ |
+| simplex-chat-ubuntu-22_04-aarch64 | [0/74](https://www.virustotal.com/gui/file/6e1fc12fbfd819e05de872fe29472f6be6553c4ee7ee223e4a1ed8bedf5038a0) | ✅ |
 | simplex-chat-ubuntu-22_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/59fd6e287eeed5d13bbbfc377abe5588f2f7948c572f105c6376cbde24a88a2a) | ✅ |
 | simplex-chat-ubuntu-22_04-x86_64 | [0/74](https://www.virustotal.com/gui/file/85a7ef602f208206103d8c072adb37b575ecc68b42fe68dad8c97afc3e510bf5) | ✅ |
 | simplex-chat-ubuntu-22_04-x86_64.deb | [0/73](https://www.virustotal.com/gui/file/c55fee1f07ff45dce43923b2737f06576e7a69767d9295007f451027abe20cab) | ✅ |
