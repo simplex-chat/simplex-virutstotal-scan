@@ -1,5 +1,5 @@
 # VirusTotal Scan Results
-_Last updated: 2026-12-27 02:05:30 UTC_
+_Last updated: 2026-12-28 03:16:24 UTC_
 
 ## [v7.1.10](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.10)
 | File | Threats detected | Safe? |
@@ -28,29 +28,30 @@ _Last updated: 2026-12-27 02:05:30 UTC_
 | simplex-desktop-x86_64.AppImage | [0/72](https://www.virustotal.com/gui/file/84d1fe6eb4e29eb97c5b636e33a8452e5260c32b329c434476bdb5bd42da683c) | ✅ |
 | simplex.apk | [0/73](https://www.virustotal.com/gui/file/8240ff68c2ee53fc87d198150000875d2b5167af8fa830ea3283de0fa1ccac62) | ✅ |
 
-## [v7.1.9](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.9)
+## [v7.2.0-beta.0](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.2.0-beta.0)
 | File | Threats detected | Safe? |
 | ---- | ---------------- | ----- |
-| simplex-aarch64.apk | [0/73](https://www.virustotal.com/gui/file/b377df90f5411ce0fcf0173f246e2a327cab5bc2bb7f66bc9f119b9e2a9fec08) | ✅ |
-| simplex-armv7a.apk | [0/72](https://www.virustotal.com/gui/file/a43a4744ff4f26d63eb4da62d0c5e8bc1eab39828149f1d7329340c341c8a8f6) | ✅ |
-| simplex-chat-macos-aarch64 | [0/73](https://www.virustotal.com/gui/file/a5f9ba7f97efe6f86aa9c48687a87ba12f0df87ca7f8b588cd7cee11195838ca) | ✅ |
-| simplex-chat-macos-x86-64 | [0/73](https://www.virustotal.com/gui/file/73c52ab34cb5d09f7bcd3a8f2d5d023405cf43288d1ad73e2014ac38397a5cfa) | ✅ |
-| simplex-chat-ubuntu-22_04-aarch64 | [0/73](https://www.virustotal.com/gui/file/761383d4ffaf11f16686234a5069ba5e912669dc345b43ae3175414493ddfa74) | ✅ |
-| simplex-chat-ubuntu-22_04-aarch64.deb | [0/73](https://www.virustotal.com/gui/file/bbe2c9ebfad78938de26c9c397fb1c11a94d912ef05b961474c94ff5703d1a80) | ✅ |
-| simplex-chat-ubuntu-22_04-x86_64 | [0/73](https://www.virustotal.com/gui/file/5704a2ddaeb2431c554c53301f8d6c740dfb8332a86eec4b59e0d47f979fd64a) | ✅ |
-| simplex-chat-ubuntu-22_04-x86_64.deb | [0/73](https://www.virustotal.com/gui/file/52d20628ce66212c56aa845309aca53fc214d258d1dbd648571308773b88b40e) | ✅ |
-| simplex-chat-ubuntu-24_04-aarch64 | [1/74](https://www.virustotal.com/gui/file/7f0ad258fe9c6b7a25f21936eee9cf572ce687de585d3e4a5057c0e5ea946ba5) | 🛑 |
-| simplex-chat-ubuntu-24_04-aarch64.deb | [0/73](https://www.virustotal.com/gui/file/bf1ec7a906769a2cfa1a32cb32aea71e765d3da48b0f9d771e7dee62ead67e21) | ✅ |
-| simplex-chat-ubuntu-24_04-x86_64 | [0/74](https://www.virustotal.com/gui/file/83267cd1aad0eabdf62b431d96a7732ba6f14047e64f4edab7ad49632f6ecb27) | ✅ |
-| simplex-chat-ubuntu-24_04-x86_64.deb | [1/73](https://www.virustotal.com/gui/file/5de0134410d7456949a625b5c8665dc7733cc01bc47a8cc12c3cd5e8a69ac7e7) | 🛑 |
-| simplex-chat-windows-x86-64 | [0/73](https://www.virustotal.com/gui/file/a0a263b7c20d38b571d825ae5a6953530d9e01bbfd2f4f944c0f2f1ddbcbd542) | ✅ |
-| simplex-desktop-aarch64.AppImage | [0/70](https://www.virustotal.com/gui/file/edd16485352e52fe3672f4b341c6985dda25533ac25a774c00ffbd5492a5ebfe) | ✅ |
-| simplex-desktop-macos-aarch64.dmg | [0/72](https://www.virustotal.com/gui/file/e89740261d929416835622fbc426290f725422619acc42db03db9a145152387b) | ✅ |
-| simplex-desktop-macos-x86_64.dmg | [0/72](https://www.virustotal.com/gui/file/b5dbe019283258052530edcca77bf420c7aa9b8ea345f01ae5894d1d5f334bee) | ✅ |
-| simplex-desktop-ubuntu-22_04-aarch64.deb | [0/70](https://www.virustotal.com/gui/file/72d1bda254a2c6b440d98edc27d244b35a6e1871d216f218f0d68df6866326db) | ✅ |
-| simplex-desktop-ubuntu-22_04-x86_64.deb | [0/71](https://www.virustotal.com/gui/file/2abc4d8d00102e2e7f4a1d5eaa23456ab771376007407f4952cf27395488da68) | ✅ |
-| simplex-desktop-ubuntu-24_04-aarch64.deb | [0/73](https://www.virustotal.com/gui/file/3caf381f4e74e399d94f9b15012d7e59baa8b9cd047e0f230423868d8487359f) | ✅ |
-| simplex-desktop-ubuntu-24_04-x86_64.deb | [0/70](https://www.virustotal.com/gui/file/d2a07204303b6f62fc2eca39274f1fcfe681f0f4533ccccdc42dc338847824de) | ✅ |
-| simplex-desktop-windows-x86_64.msi | [0/70](https://www.virustotal.com/gui/file/43f7260cb6aab7f92feb8185f2d98d6e32a0214fefa01d4b637c588554f644f5) | ✅ |
-| simplex-desktop-x86_64.AppImage | [0/72](https://www.virustotal.com/gui/file/4774ad2e6d0ef13853429008c88db8509733dc005b616df09bef6e7b0df4aa6c) | ✅ |
-| simplex.apk | [0/73](https://www.virustotal.com/gui/file/b377df90f5411ce0fcf0173f246e2a327cab5bc2bb7f66bc9f119b9e2a9fec08) | ✅ |
+| simplex-aarch64.apk | [0/74](https://www.virustotal.com/gui/file/76ca5e56f5f910eb78d7f2dc9d465c1b68fb6c96c37d97f42384b718835cfef1) | ✅ |
+| simplex-android-foss-mapping.txt.gz | [0/74](https://www.virustotal.com/gui/file/77b8d5e181408c6be5289ae0e58fc31a4070fffa82e09bf1ffb6975148b23d72) | ✅ |
+| simplex-android-google-mapping.txt.gz | [0/74](https://www.virustotal.com/gui/file/462c8e9b7581e2abedad196712408b2e8bbcd19f313ca1d01a8381c77f28fd94) | ✅ |
+| simplex-armv7a.apk | [0/74](https://www.virustotal.com/gui/file/9043f4cc04c4a392b70ab11d638640fa48cb1f55a5e17598a21b45b5efdc3898) | ✅ |
+| simplex-chat-macos-aarch64 | [0/74](https://www.virustotal.com/gui/file/853739520c3fe1fb708bd35b50302ac01535f3eecb39d487a0c34d074078abc7) | ✅ |
+| simplex-chat-macos-x86-64 | [0/74](https://www.virustotal.com/gui/file/d91fba548804cd9cd617f3472c14477f9e520b0f771e4b229fddca54bcc78a43) | ✅ |
+| simplex-chat-ubuntu-22_04-aarch64 | [0/74](https://www.virustotal.com/gui/file/a15660d68fe6908ac522598a5ff6eda7b3ece6f2800edbcff4eecf2d0560ee25) | ✅ |
+| simplex-chat-ubuntu-22_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/9a8fd03fcae2e52723776c032508c19539c7c89c6c43e7dc8c720901f301a3f3) | ✅ |
+| simplex-chat-ubuntu-22_04-x86_64 | [0/74](https://www.virustotal.com/gui/file/86e9988052b86946d8b5f9f17f79fd80fd556c997fc11f334bba725a159ef023) | ✅ |
+| simplex-chat-ubuntu-22_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/70b7ab9d003c8a3d703a10850857d572fae72c240ee21cfcd1e72668809b419e) | ✅ |
+| simplex-chat-ubuntu-24_04-aarch64 | [0/74](https://www.virustotal.com/gui/file/e565b38698e3427931433546d93f4130891cd8866be50a0f0bcde13a832b2744) | ✅ |
+| simplex-chat-ubuntu-24_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/ce192d229eae6ef45ae18544e0a4715dee734a893d6a2ff3f0c917e1da2f1153) | ✅ |
+| simplex-chat-ubuntu-24_04-x86_64 | [0/74](https://www.virustotal.com/gui/file/0f2ec944b27b7d5b7920ceb5dddd839465bdf710821fc36da869ad6962a69d1a) | ✅ |
+| simplex-chat-ubuntu-24_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/6a8df608e69bc8b96bf0f73c48a42db05d1ae528e2e435b51426006b0ad6448a) | ✅ |
+| simplex-chat-windows-x86-64 | [0/74](https://www.virustotal.com/gui/file/233ce984ad63db719e8e3bf108912285cfa7052443be9b148d94045912217db7) | ✅ |
+| simplex-desktop-aarch64.AppImage | [0/74](https://www.virustotal.com/gui/file/dcce14ca2adc13b861ff2410ec49579b49dba6fea49f3e0ec7585f0813ed0c9f) | ✅ |
+| simplex-desktop-macos-aarch64-postgres.dmg | [0/74](https://www.virustotal.com/gui/file/d6b0a0766517c9de1ed2c9db419c3507df4e3b7da6e4f8875f6eeb27146f2903) | ✅ |
+| simplex-desktop-macos-aarch64.dmg | [0/74](https://www.virustotal.com/gui/file/64d8ae1e42033212a0b036c5e10ebd1b3f715fb5881361c6db56c22f7905e98d) | ✅ |
+| simplex-desktop-ubuntu-22_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/79b94c10473b39d392f6dad81ba44a260540b52e39010b35687f207a96f6912d) | ✅ |
+| simplex-desktop-ubuntu-22_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/3d2739be7ed7c0ce2a99a42685b798c767969cea86d644473b243c2369039e9b) | ✅ |
+| simplex-desktop-ubuntu-24_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/f9bea0bcd0bba25e7bbfff5cd3dbf08bdfde2e0c491729839407cef133313b84) | ✅ |
+| simplex-desktop-ubuntu-24_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/1f987d78d1cfd91d3b1e5b59f09293805e4615151c3fb183dc3ac9c1b508a09f) | ✅ |
+| simplex-desktop-windows-x86_64.msi | [0/74](https://www.virustotal.com/gui/file/f1959e611cd2d7c66b3bb1501f089f5e405708fc78254b3ae23da817583b467e) | ✅ |
+| simplex-desktop-x86_64.AppImage | [1/74](https://www.virustotal.com/gui/file/ef21dec3821531c60bc54d26038a6eafa1d5d39ec6d45f523dea1dd1304d8b1c) | 🛑 |
