@@ -1,5 +1,5 @@
 # VirusTotal Scan Results
-_Last updated: 2026-12-28 03:16:24 UTC_
+_Last updated: 2026-12-29 02:11:45 UTC_
 
 ## [v7.1.10](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.10)
 | File | Threats detected | Safe? |
@@ -49,6 +49,7 @@ _Last updated: 2026-12-28 03:16:24 UTC_
 | simplex-desktop-aarch64.AppImage | [0/74](https://www.virustotal.com/gui/file/dcce14ca2adc13b861ff2410ec49579b49dba6fea49f3e0ec7585f0813ed0c9f) | ✅ |
 | simplex-desktop-macos-aarch64-postgres.dmg | [0/74](https://www.virustotal.com/gui/file/d6b0a0766517c9de1ed2c9db419c3507df4e3b7da6e4f8875f6eeb27146f2903) | ✅ |
 | simplex-desktop-macos-aarch64.dmg | [0/74](https://www.virustotal.com/gui/file/64d8ae1e42033212a0b036c5e10ebd1b3f715fb5881361c6db56c22f7905e98d) | ✅ |
+| simplex-desktop-macos-x86_64.dmg | [0/74](https://www.virustotal.com/gui/file/9c1b2dccf469175d5b1bd9ec2ba4d5dc5967d1ee857755e003ea9894106df50a) | ✅ |
 | simplex-desktop-ubuntu-22_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/79b94c10473b39d392f6dad81ba44a260540b52e39010b35687f207a96f6912d) | ✅ |
 | simplex-desktop-ubuntu-22_04-x86_64.deb | [0/74](https://www.virustotal.com/gui/file/3d2739be7ed7c0ce2a99a42685b798c767969cea86d644473b243c2369039e9b) | ✅ |
 | simplex-desktop-ubuntu-24_04-aarch64.deb | [0/74](https://www.virustotal.com/gui/file/f9bea0bcd0bba25e7bbfff5cd3dbf08bdfde2e0c491729839407cef133313b84) | ✅ |
